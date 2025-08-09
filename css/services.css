@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border:none;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    }
+    body{
+        
+        background-image: url(../imag/wallper.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        color: aliceblue;
+    }
+
+        .container{
+            background-image: url(../imag/wallper.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .navigation{
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: space-between;
+        }
+         .navigation .lnav {
+            text-transform: capitalize;
+            margin-top :10px;
+            display: flex;
+        
+        
+        }
+        .navigation .lnav h1{
+            color:darkorange;
+        margin-left: 30px;
+        font-size: 28px;
+        }
+        
+        
+        
+        .navigation .rnav{
+        margin-top: 10px;
+        margin-right: 20px;
+        width: 100px;
+        }
+         ul{
+            width: 700px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            justify-content: space-between;
+            margin-left: 120px;
+            font-size: 20px;
+        }
+        .lnav a{
+            color: white;
+        font-size: 20px;
+        
+        }
+        .rnav a{
+            
+            color: white;
+            font-size: 15px;
+            text-transform: capitalize;
+        }
+        .rnav button{
+            padding: 5px 20px;
+        position: relative;
+        z-index: 0;
+        background-color: transparent;
+        cursor: pointer;
+            width: 80px;
+        border :1px solid;
+        padding: 5px;
+        border-radius: 13px;
+        border-bottom: 2px solid rgb(75, 75, 162);
+        border-left: 2px solid rgba(212, 82, 212,);
+        border-top: 2px solid rgb(158, 100, 79);
+        border-right: 2px solid rgb(236, 106, 106);
+        box-shadow: 3px 3px 5px 2px rgba(185, 105, 105, 0.611);
+        
+        }
+        .lnav button{
+            background-color: transparent;
+        }
+        .lnav ul button:hover{
+        transform: translate(10px,2px);
+        position: relative;
+        padding: 3px 3px;
+        border-radius: 13px;
+        border-bottom: 2px solid rgb(197, 175, 104);
+        border-left: 2px solid rgb(128, 74, 119);
+        border-right: 2px solid rgb(217, 118, 82);
+        border-top:2px solid rgb(45, 176, 213);
+        transition: 0.5s;
+        box-shadow:3px 3px 5px 2px rgba(157, 65, 65, 0.611) ;
+        
+        
+        }
+        .rnav button:hover{
+            transition: 0.5s;
+            transform: translate(10px,3px);
+        }
+        /* __________________________________NAV_______________ */
+.serv{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+h2{
+ color: rgba(0, 242, 255, 0.708);
+
+}
+p{
+   font-size: 20px;
+
+}

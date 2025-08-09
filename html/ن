@@ -1,0 +1,16 @@
+start
+num1=4
+num2=2
+sum=num1^num2
+sum =16
+end
+
+
+# _____________________
+start
+input1=bread;
+input2=cheese;
+input3=cucumber;
+open input1 and add  input2 and input3 inside it
+end
+
